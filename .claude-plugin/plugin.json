@@ -21,5 +21,9 @@
     "withdrawal-button"
   ],
   "privacyPolicyUrl": "https://shopproof.app/privacy/#mcp",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/webappswiz/shopproof-claude-plugin",
+  "supportUrl": "https://shopproof.app/support/",
+  "documentationUrl": "https://shopproof.app/mcp/",
+  "termsOfServiceUrl": "https://shopproof.app/terms/"
 }
