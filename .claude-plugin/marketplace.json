@@ -1,0 +1,15 @@
+{
+  "name": "shopproof",
+  "description": "Shopproof plugins for Claude: EU consumer rules for online shops.",
+  "owner": {
+    "name": "Apex Point Consulting GmbH (Shopproof)",
+    "email": "hello@shopproof.app"
+  },
+  "plugins": [
+    {
+      "name": "shopproof",
+      "source": "./",
+      "description": "EU consumer rules for online shops, a shop check and withdrawal button wording, with official sources. Technical help, not legal advice."
+    }
+  ]
+}

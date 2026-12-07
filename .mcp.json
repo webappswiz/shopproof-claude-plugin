@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shopproof": {
+      "type": "http",
+      "url": "https://shopproof.app/mcp"
+    }
+  }
+}

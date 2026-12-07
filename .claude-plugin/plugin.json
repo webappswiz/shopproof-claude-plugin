@@ -1,0 +1,25 @@
+{
+  "name": "shopproof",
+  "displayName": "Shopproof EU shop rules",
+  "version": "0.1.0",
+  "description": "Find out which EU consumer rules apply to your online shop, check your live shop, and get the withdrawal button wording, with the official source for every answer. Technical help, not legal advice.",
+  "author": {
+    "name": "Apex Point Consulting GmbH (Shopproof)",
+    "email": "hello@shopproof.app",
+    "url": "https://shopproof.app/"
+  },
+  "homepage": "https://shopproof.app/mcp/",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "eu",
+    "online-shop",
+    "consumer-rules",
+    "shopify",
+    "woocommerce",
+    "shopware",
+    "withdrawal-button"
+  ],
+  "privacyPolicyUrl": "https://shopproof.app/privacy/#mcp",
+  "icon": ".claude-plugin/icon.png"
+}
