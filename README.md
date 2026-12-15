@@ -27,6 +27,18 @@ Full detail covers EU-wide rules plus Austria, Germany, France, Italy and the Ne
 - "Check my shop example-shop.de for German customers and tell me what is missing."
 - "Which new EU rules for online shops start in the next six months?"
 
+## Step-by-step guides
+
+The same rules, written up for people, with official sources (all guides: https://shopproof.app/guides/, in German: https://shopproof.app/guides/de/):
+
+- EU withdrawal button: [Shopify](https://shopproof.app/guides/shopify-withdrawal-button/), [WooCommerce](https://shopproof.app/guides/woocommerce-withdrawal-button/), [Shopware](https://shopproof.app/guides/shopware-withdrawal-button/), [JTL-Shop](https://shopproof.app/guides/jtl-shop-withdrawal-button/)
+- [Legal guarantee notice and durability label](https://shopproof.app/guides/guarantee-notice-durability-label/)
+- [GPSR product safety details in WooCommerce](https://shopproof.app/guides/woocommerce-gpsr/)
+- [European Accessibility Act for online shops](https://shopproof.app/guides/accessibility-act-online-shops/)
+- [EU Battery Regulation for online shops](https://shopproof.app/guides/battery-regulation-online-shops/)
+- [Packaging registration in Germany (LUCID)](https://shopproof.app/guides/packaging-registration-lucid/)
+- [New EU product liability rules](https://shopproof.app/guides/product-liability-online-shops/)
+
 ## What it connects to and sends
 
 The plugin runs no code on your machine. It declares one remote MCP server:
